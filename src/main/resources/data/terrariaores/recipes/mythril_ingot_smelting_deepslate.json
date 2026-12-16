@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "terrariaores:deepslate_mythril_ore"
+  },
+  "result": "terrariaores:mythril_ingot"
+}

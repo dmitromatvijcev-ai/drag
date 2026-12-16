@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "terrariaores:mythril_ingot"
+    },
+    {
+      "item": "terrariaores:mythril_ingot"
+    },
+    {
+      "item": "terrariaores:adamantite_ingot"
+    },
+    {
+      "item": "terrariaores:adamantite_ingot"
+    }
+  ],
+  "result": {
+    "item": "terrariaores:titanium_ingot",
+    "count": 1
+  }
+}

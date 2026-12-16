@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "I I",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "terrariaores:adamantite_ingot"
+    }
+  },
+  "result": {
+    "item": "terrariaores:adamantite_chestplate"
+  }
+}
