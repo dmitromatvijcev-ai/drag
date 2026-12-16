@@ -1,0 +1,6 @@
+{
+  "parent": "terrariaores:item/adamantite_bow",
+  "textures": {
+    "layer0": "terrariaores:item/adamantite_bow_pulling_0"
+  }
+}
